@@ -7,7 +7,7 @@ function SideBar() {
     const isHidden = useSideBar((state) => state.isHidden)
     const Hide = useSideBar((state) => state.Hide)
   return (
-    <nav className={`h-screen fixed md:static top-0 bg-secondary w-100 min-w-80 max-w-[500px] transition ${isHidden ? "-translate-x-130" : "translate-x-0"} md:translate-x-0`}>
+    <nav className={`h-screen fixed md:static top-0 bg-secondary w-100 min-w-95 max-w-[500px] transition ${isHidden ? "-translate-x-130" : "translate-x-0"} md:translate-x-0`}>
         <section className='makeflex p-4'>
             <h3 className='cursor-pointer font-semibold'>
                 LOGO
