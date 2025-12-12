@@ -1,6 +1,6 @@
 import { BrowserRouter, Route, Routes } from 'react-router-dom'
 import './App.css'
-import Land from './pages/Land'
+import HomePage from './pages/HomePage'
 
 
 function App() {
@@ -8,7 +8,7 @@ function App() {
   return (
     <BrowserRouter>
       <Routes>
-        <Route index element={<Land.jsx />} /> 
+        <Route index element={<HomePage />} /> 
       </Routes>
     </BrowserRouter>
   )

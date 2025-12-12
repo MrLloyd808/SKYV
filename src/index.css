@@ -3,3 +3,26 @@
   themes: all;
 }
 
+@plugin "daisyui/theme" {
+  name: "luxury";
+  default: true;
+  --color-primary: var(--color-neutral-content);
+  --color-secondary: #09090B;
+  --border-color: #DCA54D;
+}
+
+@plugin "daisyui/theme" {
+  name: "nord";
+  default: true;
+  --color-primary: var(--color-accent);
+  --color-secondary: #ECEFF4;
+  --border-color: #99090B;
+}
+
+header {
+  border-bottom: 1px solid var(--border-color);
+}
+
+nav {
+  border-right: 1px solid var(--border-color);
+}
